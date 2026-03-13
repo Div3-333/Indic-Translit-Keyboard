@@ -1,0 +1,25 @@
+store(&NAME) 'Old Tamil Sanskrit IAST'
+store(&VERSION) '1.0'
+store(&TARGETS) 'touch'
+store(&LAYOUTFILE) 'oldtamil_sanskrit.keyman-touch-layout'
+store(&FONT) 'Noto Sans Brahmi'
+store(&KEYBOARDVERSION) '1.0'
+store(&COPYRIGHT) '© Your Name'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+'k' + 'h' > 'kh'
+'g' + 'h' > 'gh'
+'c' + 'h' > 'ch'
+'j' + 'h' > 'jh'
+'ṭ' + 'h' > 'ṭh'
+'ḍ' + 'h' > 'ḍh'
+'t' + 'h' > 'th'
+'d' + 'h' > 'dh'
+'p' + 'h' > 'ph'
+'b' + 'h' > 'bh'
+
+c For test purposes, you may copy/paste these rules!
+

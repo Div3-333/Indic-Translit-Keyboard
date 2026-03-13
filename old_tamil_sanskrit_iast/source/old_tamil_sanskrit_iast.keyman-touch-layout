@@ -1,0 +1,701 @@
+{
+  "phone": {
+    "font": "Noto Sans Brahmi",
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "K_A",
+                "text": "a"
+              },
+              {
+                "id": "K_AA",
+                "text": "ā"
+              },
+              {
+                "id": "K_I",
+                "text": "i"
+              },
+              {
+                "id": "K_II",
+                "text": "ī"
+              },
+              {
+                "id": "K_U",
+                "text": "u"
+              },
+              {
+                "id": "K_UU",
+                "text": "ū"
+              },
+              {
+                "id": "K_RV",
+                "text": "r̥"
+              },
+              {
+                "id": "K_RRV",
+                "text": "r̥̄"
+              },
+              {
+                "id": "K_LV",
+                "text": "l̥"
+              },
+              {
+                "id": "K_LLV",
+                "text": "l̥̄"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "K_E",
+                "text": "e"
+              },
+              {
+                "id": "K_EE",
+                "text": "ē"
+              },
+              {
+                "id": "K_AI",
+                "text": "ai"
+              },
+              {
+                "id": "K_O",
+                "text": "o"
+              },
+              {
+                "id": "K_OO",
+                "text": "ō"
+              },
+              {
+                "id": "K_AU",
+                "text": "au"
+              },
+              {
+                "id": "K_ANS",
+                "text": "ṁ"
+              },
+              {
+                "id": "K_DOTN",
+                "text": "ṃ"
+              },
+              {
+                "id": "K_CAN",
+                "text": "m̐"
+              },
+              {
+                "id": "K_VSRG",
+                "text": "ḥ"
+              },
+              {
+                "id": "K_VED3",
+                "text": "॑"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "K_K",
+                "text": "k"
+              },
+              {
+                "id": "K_C",
+                "text": "c"
+              },
+              {
+                "id": "K_TT",
+                "text": "ṭ"
+              },
+              {
+                "id": "K_T",
+                "text": "t"
+              },
+              {
+                "id": "K_P",
+                "text": "p"
+              },
+              {
+                "id": "K_Y",
+                "text": "y"
+              },
+              {
+                "id": "K_L",
+                "text": "l"
+              },
+              {
+                "id": "K_RN",
+                "text": "ṟ"
+              },
+              {
+                "id": "K_SH",
+                "text": "ś"
+              },
+              {
+                "id": "K_H",
+                "text": "h"
+              },
+              {
+                "id": "K_VED4",
+                "text": "᳚"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "K_G",
+                "text": "g"
+              },
+              {
+                "id": "K_J",
+                "text": "j"
+              },
+              {
+                "id": "K_DD",
+                "text": "ḍ"
+              },
+              {
+                "id": "K_D",
+                "text": "d"
+              },
+              {
+                "id": "K_B",
+                "text": "b"
+              },
+              {
+                "id": "K_R",
+                "text": "r"
+              },
+              {
+                "id": "K_LL",
+                "text": "ḷ"
+              },
+              {
+                "id": "K_TLN",
+                "text": "ṯ"
+              },
+              {
+                "id": "K_SS",
+                "text": "ṣ"
+              },
+              {
+                "id": "K_YGRV",
+                "text": "ẏ"
+              },
+              {
+                "id": "K_A8F3",
+                "text": "ꣳ"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "K_NG",
+                "text": "ṅ"
+              },
+              {
+                "id": "K_NY",
+                "text": "ñ"
+              },
+              {
+                "id": "K_NN",
+                "text": "ṇ"
+              },
+              {
+                "id": "K_N",
+                "text": "n"
+              },
+              {
+                "id": "K_M",
+                "text": "m"
+              },
+              {
+                "id": "K_V",
+                "text": "v"
+              },
+              {
+                "id": "K_LDOT",
+                "text": "ḻ"
+              },
+              {
+                "id": "K_NNA",
+                "text": "ṉ"
+              },
+              {
+                "id": "K_S",
+                "text": "s"
+              },
+              {
+                "id": "K_KDOT",
+                "text": "ḵ"
+              },
+              {
+                "id": "K_VED5",
+                "text": "᳕"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              {
+                "id": "K_SHIFT",
+                "text": "⇧",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "shift"
+              },
+              {
+                "id": "K_DVEXT",
+                "text": "DEVA",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "rightctrl"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "␣",
+                "width": 500
+              },
+              {
+                "id": "K_ENTER",
+                "text": "⏎",
+                "width": 100,
+                "sp": 1
+              },
+              {
+                "id": "K_BKSP",
+                "text": "⌫",
+                "width": 100,
+                "sp": 1
+              },
+              {
+                "id": "K_VED",
+                "text": "᳡"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "K_1CD0",
+                "text": "᳐"
+              },
+              {
+                "id": "K_1CD1",
+                "text": "᳑"
+              },
+              {
+                "id": "K_1CD2",
+                "text": "᳒"
+              },
+              {
+                "id": "K_1CD3",
+                "text": "᳓"
+              },
+              {
+                "id": "K_1CD4",
+                "text": "᳔"
+              },
+              {
+                "id": "K_1CD5",
+                "text": "᳕"
+              },
+              {
+                "id": "K_1CD6",
+                "text": "᳖"
+              },
+              {
+                "id": "K_1CD7",
+                "text": "᳗"
+              },
+              {
+                "id": "K_1CD8",
+                "text": "᳘"
+              },
+              {
+                "id": "K_1CD9",
+                "text": "᳙"
+              },
+              {
+                "id": "K_1CDA",
+                "text": "᳚"
+              },
+              {
+                "id": "K_1CDB",
+                "text": "᳛"
+              },
+              {
+                "id": "K_1CDC",
+                "text": "᳜"
+              },
+              {
+                "id": "K_1CDD",
+                "text": "᳝"
+              },
+              {
+                "id": "K_1CDE",
+                "text": "᳞"
+              },
+              {
+                "id": "K_1CDF",
+                "text": "᳟"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "K_1CE0",
+                "text": "᳠"
+              },
+              {
+                "id": "K_1CE1",
+                "text": "᳡"
+              },
+              {
+                "id": "K_1CE2",
+                "text": "᳢"
+              },
+              {
+                "id": "K_1CE3",
+                "text": "᳣"
+              },
+              {
+                "id": "K_1CE4",
+                "text": "᳤"
+              },
+              {
+                "id": "K_1CE5",
+                "text": "᳥"
+              },
+              {
+                "id": "K_1CE6",
+                "text": "᳦"
+              },
+              {
+                "id": "K_1CE7",
+                "text": "᳧"
+              },
+              {
+                "id": "K_1CE8",
+                "text": "᳨"
+              },
+              {
+                "id": "K_1CE9",
+                "text": "ᳩ"
+              },
+              {
+                "id": "K_1CEA",
+                "text": "ᳪ"
+              },
+              {
+                "id": "K_1CEB",
+                "text": "ᳫ"
+              },
+              {
+                "id": "K_1CEC",
+                "text": "ᳬ"
+              },
+              {
+                "id": "K_1CED",
+                "text": "᳭"
+              },
+              {
+                "id": "K_1CEE",
+                "text": "ᳮ"
+              },
+              {
+                "id": "K_1CEF",
+                "text": "ᳯ"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "K_1CF0",
+                "text": "ᳰ"
+              },
+              {
+                "id": "K_1CF1",
+                "text": "ᳱ"
+              },
+              {
+                "id": "K_1CF2",
+                "text": "ᳲ"
+              },
+              {
+                "id": "K_1CF3",
+                "text": "ᳳ"
+              },
+              {
+                "id": "K_1CF4",
+                "text": "᳴"
+              },
+              {
+                "id": "K_1CF5",
+                "text": "ᳵ"
+              },
+              {
+                "id": "K_1CF6",
+                "text": "ᳶ"
+              },
+              {
+                "id": "K_1CF7",
+                "text": "᳷"
+              },
+              {
+                "id": "K_1CF8",
+                "text": "᳸"
+              },
+              {
+                "id": "K_1CF9",
+                "text": "᳹"
+              },
+              {
+                "id": "K_1CFA",
+                "text": "ᳺ"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "K_DEFAULT",
+                "text": "ABC",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "default"
+              },
+              {
+                "id": "K_DVEXT",
+                "text": "DEVA",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "rightctrl"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "␣",
+                "width": 500
+              },
+              {
+                "id": "K_ENTER",
+                "text": "⏎",
+                "width": 100,
+                "sp": 1
+              },
+              {
+                "id": "K_BKSP",
+                "text": "⌫",
+                "width": 100,
+                "sp": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rightctrl",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "K_A8E0",
+                "text": "꣠"
+              },
+              {
+                "id": "K_A8E1",
+                "text": "꣡"
+              },
+              {
+                "id": "K_A8E2",
+                "text": "꣢"
+              },
+              {
+                "id": "K_A8E3",
+                "text": "꣣"
+              },
+              {
+                "id": "K_A8E4",
+                "text": "꣤"
+              },
+              {
+                "id": "K_A8E5",
+                "text": "꣥"
+              },
+              {
+                "id": "K_A8E6",
+                "text": "꣦"
+              },
+              {
+                "id": "K_A8E7",
+                "text": "꣧"
+              },
+              {
+                "id": "K_A8E8",
+                "text": "꣨"
+              },
+              {
+                "id": "K_A8E9",
+                "text": "꣩"
+              },
+              {
+                "id": "K_A8EA",
+                "text": "꣪"
+              },
+              {
+                "id": "K_A8EB",
+                "text": "꣫"
+              },
+              {
+                "id": "K_A8EC",
+                "text": "꣬"
+              },
+              {
+                "id": "K_A8ED",
+                "text": "꣭"
+              },
+              {
+                "id": "K_A8EE",
+                "text": "꣮"
+              },
+              {
+                "id": "K_A8EF",
+                "text": "꣯"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "K_A8F0",
+                "text": "꣰"
+              },
+              {
+                "id": "K_A8F1",
+                "text": "꣱"
+              },
+              {
+                "id": "K_A8F2",
+                "text": "ꣲ"
+              },
+              {
+                "id": "K_A8F3",
+                "text": "ꣳ"
+              },
+              {
+                "id": "K_A8F4",
+                "text": "ꣴ"
+              },
+              {
+                "id": "K_A8F5",
+                "text": "ꣵ"
+              },
+              {
+                "id": "K_A8F6",
+                "text": "ꣶ"
+              },
+              {
+                "id": "K_A8F7",
+                "text": "ꣷ"
+              },
+              {
+                "id": "K_A8F8",
+                "text": "꣸"
+              },
+              {
+                "id": "K_A8F9",
+                "text": "꣹"
+              },
+              {
+                "id": "K_A8FA",
+                "text": "꣺"
+              },
+              {
+                "id": "K_A8FB",
+                "text": "ꣻ"
+              },
+              {
+                "id": "K_A8FC",
+                "text": "꣼"
+              },
+              {
+                "id": "K_A8FD",
+                "text": "ꣽ"
+              },
+              {
+                "id": "K_A8FE",
+                "text": "ꣾ"
+              },
+              {
+                "id": "K_A8FF",
+                "text": "ꣿ"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "K_DEFAULT",
+                "text": "ABC",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "default"
+              },
+              {
+                "id": "K_SHIFT",
+                "text": "⇧",
+                "width": 100,
+                "sp": 1,
+                "nextlayer": "shift"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "␣",
+                "width": 500
+              },
+              {
+                "id": "K_ENTER",
+                "text": "⏎",
+                "width": 100,
+                "sp": 1
+              },
+              {
+                "id": "K_BKSP",
+                "text": "⌫",
+                "width": 100,
+                "sp": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

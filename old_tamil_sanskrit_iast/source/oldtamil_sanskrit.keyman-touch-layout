@@ -1,0 +1,239 @@
+{
+  "phone": {
+    "font": "Noto Sans Brahmi",
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "T_A", "text": "a", "width": 91, "output": "a" },
+              { "id": "T_AA", "text": "ā", "width": 91, "output": "ā" },
+              { "id": "T_I", "text": "i", "width": 91, "output": "i" },
+              { "id": "T_II", "text": "ī", "width": 91, "output": "ī" },
+              { "id": "T_U", "text": "u", "width": 91, "output": "u" },
+              { "id": "T_UU", "text": "ū", "width": 91, "output": "ū" },
+              { "id": "T_RV", "text": "r̥", "width": 91, "output": "r̥" },
+              { "id": "T_RRV", "text": "r̥̄", "width": 91, "output": "r̥̄" },
+              { "id": "T_LV", "text": "l̥", "width": 91, "output": "l̥" },
+              { "id": "T_LLV", "text": "l̥̄", "width": 91, "output": "l̥̄" },
+              { "id": "T_VEDX", "text": "॒", "width": 91, "output": "॒" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "T_E", "text": "e", "width": 91, "output": "e" },
+              { "id": "T_EE", "text": "ē", "width": 91, "output": "ē" },
+              { "id": "T_AI", "text": "ai", "width": 91, "output": "ai" },
+              { "id": "T_O", "text": "o", "width": 91, "output": "o" },
+              { "id": "T_OO", "text": "ō", "width": 91, "output": "ō" },
+              { "id": "T_AU", "text": "au", "width": 91, "output": "au" },
+              { "id": "T_ANS", "text": "ṁ", "width": 91, "output": "ṁ" },
+              { "id": "T_DOTN", "text": "ṃ", "width": 91, "output": "ṃ" },
+              { "id": "T_CAN", "text": "m̐", "width": 91, "output": "m̐" },
+              { "id": "T_VSRG", "text": "ḥ", "width": 91, "output": "ḥ" },
+              { "id": "T_VED3", "text": "॑", "width": 91, "output": "॑" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "T_K", "text": "k", "width": 91, "output": "k" },
+              { "id": "T_C", "text": "c", "width": 91, "output": "c" },
+              { "id": "T_TT", "text": "ṭ", "width": 91, "output": "ṭ" },
+              { "id": "T_T", "text": "t", "width": 91, "output": "t" },
+              { "id": "T_P", "text": "p", "width": 91, "output": "p" },
+              { "id": "T_Y", "text": "y", "width": 91, "output": "y" },
+              { "id": "T_L", "text": "l", "width": 91, "output": "l" },
+              { "id": "T_RN", "text": "ṟ", "width": 91, "output": "ṟ" },
+              { "id": "T_SH", "text": "ś", "width": 91, "output": "ś" },
+              { "id": "T_H", "text": "h", "width": 91, "output": "h" },
+              { "id": "T_VED4", "text": "᳚", "width": 91, "output": "᳚" }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "T_G", "text": "g", "width": 91, "output": "g" },
+              { "id": "T_J", "text": "j", "width": 91, "output": "j" },
+              { "id": "T_DD", "text": "ḍ", "width": 91, "output": "ḍ" },
+              { "id": "T_D", "text": "d", "width": 91, "output": "d" },
+              { "id": "T_B", "text": "b", "width": 91, "output": "b" },
+              { "id": "T_R", "text": "r", "width": 91, "output": "r" },
+              { "id": "T_LL", "text": "ḷ", "width": 91, "output": "ḷ" },
+              { "id": "T_TLN", "text": "ṯ", "width": 91, "output": "ṯ" },
+              { "id": "T_SS", "text": "ṣ", "width": 91, "output": "ṣ" },
+              { "id": "T_YGRV", "text": "ẏ", "width": 91, "output": "ẏ" },
+              { "id": "T_A8F3", "text": "ꣳ", "width": 91, "output": "ꣳ" }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              { "id": "T_NG", "text": "ṅ", "width": 91, "output": "ṅ" },
+              { "id": "T_NY", "text": "ñ", "width": 91, "output": "ñ" },
+              { "id": "T_NN", "text": "ṇ", "width": 91, "output": "ṇ" },
+              { "id": "T_N", "text": "n", "width": 91, "output": "n" },
+              { "id": "T_M", "text": "m", "width": 91, "output": "m" },
+              { "id": "T_V", "text": "v", "width": 91, "output": "v" },
+              { "id": "T_LDOT", "text": "ḻ", "width": 91, "output": "ḻ" },
+              { "id": "T_NNA", "text": "ṉ", "width": 91, "output": "ṉ" },
+              { "id": "T_S", "text": "s", "width": 91, "output": "s" },
+              { "id": "T_KDOT", "text": "ḵ", "width": 91, "output": "ḵ" },
+              { "id": "T_VED5", "text": "᳕", "width": 91, "output": "᳕" }
+            ]
+          },
+          {
+            "id": 6,
+            "key": [
+              { "id": "K_SHIFT", "text": "⇧", "width": 100, "sp": 1, "nextlayer": "shift" },
+              { "id": "T_DVEXT", "text": "DEVA", "width": 100, "sp": 1, "nextlayer": "rightctrl" },
+              { "id": "K_LOPT", "text": "⚙", "width": 100 },
+              { "id": "K_SPACE", "text": "␣", "width": 400, "output": " " },
+              { "id": "K_ENTER", "text": "⏎", "width": 100, "sp": 1, "output": "\n" },
+              { "id": "K_BKSP", "text": "⌫", "width": 100, "sp": 1, "id": "K_BKSP" },
+              { "id": "T_VED", "text": "᳡", "width": 100, "output": "᳡" }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "shift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "T_1CD0", "text": "᳐", "width": 62, "output": "᳐" },
+              { "id": "T_1CD1", "text": "᳑", "width": 62, "output": "᳑" },
+              { "id": "T_1CD2", "text": "᳒", "width": 62, "output": "᳒" },
+              { "id": "T_1CD3", "text": "᳓", "width": 62, "output": "᳓" },
+              { "id": "T_1CD4", "text": "᳔", "width": 62, "output": "᳔" },
+              { "id": "T_1CD5", "text": "᳕", "width": 62, "output": "᳕" },
+              { "id": "T_1CD6", "text": "᳖", "width": 62, "output": "᳖" },
+              { "id": "T_1CD7", "text": "᳗", "width": 62, "output": "᳗" },
+              { "id": "T_1CD8", "text": "᳘", "width": 62, "output": "᳘" },
+              { "id": "T_1CD9", "text": "᳙", "width": 62, "output": "᳙" },
+              { "id": "T_1CDA", "text": "᳚", "width": 62, "output": "᳚" },
+              { "id": "T_1CDB", "text": "᳛", "width": 62, "output": "᳛" },
+              { "id": "T_1CDC", "text": "᳜", "width": 62, "output": "᳜" },
+              { "id": "T_1CDD", "text": "᳝", "width": 62, "output": "᳝" },
+              { "id": "T_1CDE", "text": "᳞", "width": 62, "output": "᳞" },
+              { "id": "T_1CDF", "text": "᳟", "width": 70, "output": "᳟" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "T_1CE0", "text": "᳠", "width": 62, "output": "᳠" },
+              { "id": "T_1CE1", "text": "᳡", "width": 62, "output": "᳡" },
+              { "id": "T_1CE2", "text": "᳢", "width": 62, "output": "᳢" },
+              { "id": "T_1CE3", "text": "᳣", "width": 62, "output": "᳣" },
+              { "id": "T_1CE4", "text": "᳤", "width": 62, "output": "᳤" },
+              { "id": "T_1CE5", "text": "᳥", "width": 62, "output": "᳥" },
+              { "id": "T_1CE6", "text": "᳦", "width": 62, "output": "᳦" },
+              { "id": "T_1CE7", "text": "᳧", "width": 62, "output": "᳧" },
+              { "id": "T_1CE8", "text": "᳨", "width": 62, "output": "᳨" },
+              { "id": "T_1CE9", "text": "ᳩ", "width": 62, "output": "ᳩ" },
+              { "id": "T_1CEA", "text": "ᳪ", "width": 62, "output": "ᳪ" },
+              { "id": "T_1CEB", "text": "ᳫ", "width": 62, "output": "ᳫ" },
+              { "id": "T_1CEC", "text": "ᳬ", "width": 62, "output": "ᳬ" },
+              { "id": "T_1CED", "text": "᳭", "width": 62, "output": "᳭" },
+              { "id": "T_1CEE", "text": "ᳮ", "width": 62, "output": "ᳮ" },
+              { "id": "T_1CEF", "text": "ᳯ", "width": 70, "output": "ᳯ" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "T_1CF0", "text": "ᳰ", "width": 91, "output": "ᳰ" },
+              { "id": "T_1CF1", "text": "ᳱ", "width": 91, "output": "ᳱ" },
+              { "id": "T_1CF2", "text": "ᳲ", "width": 91, "output": "ᳲ" },
+              { "id": "T_1CF3", "text": "ᳳ", "width": 91, "output": "ᳳ" },
+              { "id": "T_1CF4", "text": "᳴", "width": 91, "output": "᳴" },
+              { "id": "T_1CF5", "text": "ᳵ", "width": 91, "output": "ᳵ" },
+              { "id": "T_1CF6", "text": "ᳶ", "width": 91, "output": "ᳶ" },
+              { "id": "T_1CF7", "text": "᳷", "width": 91, "output": "᳷" },
+              { "id": "T_1CF8", "text": "᳸", "width": 91, "output": "᳸" },
+              { "id": "T_1CF9", "text": "᳹", "width": 91, "output": "᳹" },
+              { "id": "T_1CFA", "text": "ᳺ", "width": 91, "output": "ᳺ" }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "T_ABC", "text": "ABC", "width": 100, "sp": 1, "nextlayer": "default" },
+              { "id": "T_DVEXT", "text": "DEVA", "width": 100, "sp": 1, "nextlayer": "rightctrl" },
+              { "id": "K_LOPT", "text": "⚙", "width": 100 },
+              { "id": "K_SPACE", "text": "␣", "width": 400, "output": " " },
+              { "id": "K_ENTER", "text": "⏎", "width": 100, "sp": 1, "output": "\n" },
+              { "id": "K_BKSP", "text": "⌫", "width": 100, "sp": 1, "id": "K_BKSP" }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "rightctrl",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "T_A8E0", "text": "꣠", "width": 62, "output": "꣠" },
+              { "id": "T_A8E1", "text": "꣡", "width": 62, "output": "꣡" },
+              { "id": "T_A8E2", "text": "꣢", "width": 62, "output": "꣢" },
+              { "id": "T_A8E3", "text": "꣣", "width": 62, "output": "꣣" },
+              { "id": "T_A8E4", "text": "꣤", "width": 62, "output": "꣤" },
+              { "id": "T_A8E5", "text": "꣥", "width": 62, "output": "꣥" },
+              { "id": "T_A8E6", "text": "꣦", "width": 62, "output": "꣦" },
+              { "id": "T_A8E7", "text": "꣧", "width": 62, "output": "꣧" },
+              { "id": "T_A8E8", "text": "꣨", "width": 62, "output": "꣨" },
+              { "id": "T_A8E9", "text": "꣩", "width": 62, "output": "꣩" },
+              { "id": "T_A8EA", "text": "꣪", "width": 62, "output": "꣪" },
+              { "id": "T_A8EB", "text": "꣫", "width": 62, "output": "꣫" },
+              { "id": "T_A8EC", "text": "꣬", "width": 62, "output": "꣬" },
+              { "id": "T_A8ED", "text": "꣭", "width": 62, "output": "꣭" },
+              { "id": "T_A8EE", "text": "꣮", "width": 62, "output": "꣮" },
+              { "id": "T_A8EF", "text": "꣯", "width": 70, "output": "꣯" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "T_A8F0", "text": "꣰", "width": 62, "output": "꣰" },
+              { "id": "T_A8F1", "text": "꣱", "width": 62, "output": "꣱" },
+              { "id": "T_A8F2", "text": "ꣲ", "width": 62, "output": "ꣲ" },
+              { "id": "T_A8F3", "text": "ꣳ", "width": 62, "output": "ꣳ" },
+              { "id": "T_A8F4", "text": "ꣴ", "width": 62, "output": "ꣴ" },
+              { "id": "T_A8F5", "text": "ꣵ", "width": 62, "output": "ꣵ" },
+              { "id": "T_A8F6", "text": "ꣶ", "width": 62, "output": "ꣶ" },
+              { "id": "T_A8F7", "text": "ꣷ", "width": 62, "output": "ꣷ" },
+              { "id": "T_A8F8", "text": "꣸", "width": 62, "output": "꣸" },
+              { "id": "T_A8F9", "text": "꣹", "width": 62, "output": "꣹" },
+              { "id": "T_A8FA", "text": "꣺", "width": 62, "output": "꣺" },
+              { "id": "T_A8FB", "text": "ꣻ", "width": 62, "output": "ꣻ" },
+              { "id": "T_A8FC", "text": "꣼", "width": 62, "output": "꣼" },
+              { "id": "T_A8FD", "text": "ꣽ", "width": 62, "output": "ꣽ" },
+              { "id": "T_A8FE", "text": "ꣾ", "width": 62, "output": "ꣾ" },
+              { "id": "T_A8FF", "text": "ꣿ", "width": 70, "output": "ꣿ" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "T_ABC", "text": "ABC", "width": 100, "sp": 1, "nextlayer": "default" },
+              { "id": "K_SHIFT", "text": "⇧", "width": 100, "sp": 1, "nextlayer": "shift" },
+              { "id": "K_LOPT", "text": "⚙", "width": 100 },
+              { "id": "K_SPACE", "text": "␣", "width": 400, "output": " " },
+              { "id": "K_ENTER", "text": "⏎", "width": 100, "sp": 1, "output": "\n" },
+              { "id": "K_BKSP", "text": "⌫", "width": 100, "sp": 1, "id": "K_BKSP" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "phone": {
+    "font": "Noto Sans Brahmi",
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          { "key": [
+            { "text":"a" },{ "text":"ā" },{ "text":"i" },{ "text":"ī" },{ "text":"u" },{ "text":"ū" },
+            { "text":"r̥" },{ "text":"r̥̄" },{ "text":"l̥" },{ "text":"l̥̄" },{ "text":"॒" },{ "text":"᳡" }
+          ]},
+          { "key": [
+            { "text":"e" },{ "text":"ē" },{ "text":"ai" },{ "text":"o" },{ "text":"ō" },{ "text":"au" },
+            { "text":"ṁ" },{ "text":"ṃ" },{ "text":"m̐" },{ "text":"ḥ" },{ "text":"॑" }
+          ]},
+          { "key": [
+            { "text":"k" },{ "text":"c" },{ "text":"ṭ" },{ "text":"t" },{ "text":"p" },{ "text":"y" },
+            { "text":"l" },{ "text":"ṟ" },{ "text":"ś" },{ "text":"h" },{ "text":"᳚" }
+          ]},
+          { "key": [
+            { "text":"g" },{ "text":"j" },{ "text":"ḍ" },{ "text":"d" },{ "text":"b" },{ "text":"r" },
+            { "text":"ḷ" },{ "text":"ṯ" },{ "text":"ṣ" },{ "text":"ẏ" },{ "text":"ꣳ" }
+          ]},
+          { "key": [
+            { "text":"ṅ" },{ "text":"ñ" },{ "text":"ṇ" },{ "text":"n" },{ "text":"m" },{ "text":"v" },
+            { "text":"ḻ" },{ "text":"ṉ" },{ "text":"s" },{ "text":"ḵ" },{ "text":"᳕" }
+          ]},
+          {
+            "key": [
+              { "id":"K_SHIFT",  "text":"⇧", "width":"100", "sp":"1", "nextlayer":"shift" },
+              { "id":"K_DVEXT",  "text":"DEVA", "width":"100", "sp":"1",  "nextlayer":"rightctrl" },
+              { "id":"K_SPACE",  "text":"␣", "width":"500" },
+              { "id":"K_ENTER",  "text":"⏎", "width":"100", "sp":"1" },
+              { "id":"K_BKSP",   "text":"⌫", "width":"100", "sp":"1" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shift",
+        "row": [
+          { "key": [
+            { "text":"᳐" },{ "text":"᳑" },{ "text":"᳒" },{ "text":"᳓" },{ "text":"᳔" },{ "text":"᳕" },{ "text":"᳖" },{ "text":"᳗" },
+            { "text":"᳘" },{ "text":"᳙" },{ "text":"᳚" },{ "text":"᳛" },{ "text":"᳜" },{ "text":"᳝" },{ "text":"᳞" },{ "text":"᳟" }
+          ]},
+          { "key": [
+            { "text":"᳠" },{ "text":"᳡" },{ "text":"᳢" },{ "text":"᳣" },{ "text":"᳤" },{ "text":"᳥" },{ "text":"᳦" },{ "text":"᳧" },
+            { "text":"᳨" },{ "text":"ᳩ" },{ "text":"ᳪ" },{ "text":"ᳫ" },{ "text":"ᳬ" },{ "text":"᳭" },{ "text":"ᳮ" },{ "text":"ᳯ" }
+          ]},
+          { "key": [
+            { "text":"ᳰ" },{ "text":"ᳱ" },{ "text":"ᳲ" },{ "text":"ᳳ" },{ "text":"᳴" },{ "text":"ᳵ" },{ "text":"ᳶ" },{ "text":"᳷" },
+            { "text":"᳸" },{ "text":"᳹" },{ "text":"ᳺ" }
+          ]},
+          {
+            "key": [
+              { "id":"K_DEFAULT",  "text":"ABC", "width":"100", "sp":"1", "nextlayer":"default" },
+              { "id":"K_DVEXT",    "text":"DEVA", "width":"100", "sp":"1",  "nextlayer":"rightctrl" },
+              { "id":"K_SPACE",    "text":"␣", "width":"500" },
+              { "id":"K_ENTER",    "text":"⏎", "width":"100", "sp":"1" },
+              { "id":"K_BKSP",     "text":"⌫", "width":"100", "sp":"1" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rightctrl",
+        "row": [
+          { "key": [
+            { "text":"꣠" },{ "text":"꣡" },{ "text":"꣢" },{ "text":"꣣" },{ "text":"꣤" },{ "text":"꣥" },{ "text":"꣦" },{ "text":"꣧" },
+            { "text":"꣨" },{ "text":"꣩" },{ "text":"꣪" },{ "text":"꣫" },{ "text":"꣬" },{ "text":"꣭" },{ "text":"꣮" },{ "text":"꣯" }
+          ]},
+          { "key": [
+            { "text":"꣰" },{ "text":"꣱" },{ "text":"ꣲ" },{ "text":"ꣳ" },{ "text":"ꣴ" },{ "text":"ꣵ" },{ "text":"ꣶ" },{ "text":"ꣷ" },
+            { "text":"꣸" },{ "text":"꣹" },{ "text":"꣺" },{ "text":"ꣻ" },{ "text":"꣼" },{ "text":"ꣽ" },{ "text":"ꣾ" },{ "text":"ꣿ" }
+          ]},
+          {
+            "key": [
+              { "id":"K_DEFAULT",  "text":"ABC", "width":"100", "sp":"1", "nextlayer":"default" },
+              { "id":"K_SHIFT",    "text":"⇧", "width":"100", "sp":"1", "nextlayer":"shift" },
+              { "id":"K_SPACE",    "text":"␣", "width":"500" },
+              { "id":"K_ENTER",    "text":"⏎", "width":"100", "sp":"1" },
+              { "id":"K_BKSP",     "text":"⌫", "width":"100", "sp":"1" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
